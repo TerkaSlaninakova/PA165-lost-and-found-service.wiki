@@ -1,6 +1,6 @@
 ## Deadline:
-1st milestone project done: Mon 29.10.2018 23:59
-1st milestone evaluation submitted: Fri 2. 11.2018 23:59
+* 1st milestone project done: Mon 29.10.2018 23:59
+* 1st milestone evaluation submitted: Fri 2. 11.2018 23:59
 
 ## [Project Requirements](https://is.muni.cz/auth/el/1433/podzim2018/PA165/seminars.qwarp?prejit=3982053):
 - [x] create a project in a Github repository that is publicly accessible (for reading). Choose a short and descriptive name. Create some project wiki to publish other information for your project.
